@@ -1,4 +1,4 @@
-﻿---
+---
 layout: archive
 title: "CV"
 published: false   # hidden for now; remove this line to publish again
