@@ -3,8 +3,8 @@ title: "Demonstrating SensiPrint: 3D-Printed Soft Foams for Physical Augmentatio
 collection: publications
 category: conferences
 permalink: /publication/sensiprint-scf-adjunct-2025
-date: 2025-09-25
-pub_year: "2025"
+date: 2026-02-18
+pub_year: "2026"
 # teaser: "publications/sensiprint.png"   # thumbnail, file goes in /images/publications/
 venue: "SCF Adjunct '25: Adjunct Proceedings of the 10th Annual ACM Symposium on Computational Fabrication"
 authors: "Jerry Cao; Yuecheng Peng; Hongrui Wu; Yuxuan Miao; Sanjana Satagopan; Runxin Shi; Brier Hehmeyer; Brett Emery; Jeffrey Lipton; Jennifer Mankoff; Shwetak Patel"
