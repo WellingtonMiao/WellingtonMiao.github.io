@@ -5,13 +5,15 @@
   Front matter fields read from each _publications/*.md entry:
     title, authors ("A; B; C"), venue, award, teaser, paperurl,
     pdfurl, projecturl, videourl, slidesurl, bibtexurl, doi, + page body
+    hide_details: true  -> no "Details" button and the title links to paperurl,
+                           even if the entry has a page body.
   Thumbnail: set  teaser: "publications/xxx.png"  (file lives in /images/publications/).
   With no teaser a neutral placeholder showing the venue is drawn instead.
 {% endcomment %}
 {% assign p = include.p %}
 {% assign has_detail = false %}
 {% assign body = p.content | strip %}
-{% if body.size > 0 %}{% assign has_detail = true %}{% endif %}
+{% if body.size > 0 and p.hide_details != true %}{% assign has_detail = true %}{% endif %}
 
 {% if has_detail %}
   {% assign title_url = p.url | prepend: base_path %}
