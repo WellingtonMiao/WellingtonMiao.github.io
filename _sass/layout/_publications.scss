@@ -1,0 +1,169 @@
+/* ==========================================================================
+   PUBLICATIONS LIST  (image on the left, details on the right)
+   Everything is nested under .pubs so it out-ranks the generic
+   `.page__content h2 / p / a` rules in _page.scss.
+   ========================================================================== */
+
+.pubs {
+
+  .pubs__year-label {
+    margin: 1.6em 0 0.4em;
+    padding: 0;
+    border: 0;
+    text-align: right;
+    font-size: 2em;
+    font-weight: 300;
+    line-height: 1;
+    color: var(--global-text-color);
+    opacity: 0.18;
+  }
+
+  .pubs__year:first-child .pubs__year-label {
+    margin-top: 0.4em;
+  }
+
+  .pub {
+    display: flex;
+    align-items: flex-start;
+    gap: 1.25em;
+    margin: 0 0 1.75em;
+  }
+
+  /* ----- thumbnail ----- */
+  .pub__thumb {
+    flex: 0 0 150px;
+    width: 150px;
+
+    a {
+      display: block;
+      text-decoration: none;
+    }
+
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+      margin: 0;
+      border-radius: $border-radius;
+      border: 1px solid var(--global-border-color);
+      transition: box-shadow 0.2s ease-in-out;
+    }
+  }
+
+  .pub__thumb-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    padding: 0.5em;
+    border-radius: $border-radius;
+    border: 1px dashed var(--global-dark-border-color);
+    background: var(--global-footer-bg-color);
+    color: var(--global-text-color-light);
+    font-size: 0.8em;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-align: center;
+  }
+
+  /* ----- text ----- */
+  .pub__body {
+    flex: 1 1 auto;
+    min-width: 0;
+
+    p {
+      margin: 0 0 0.35em;
+      font-size: 0.85em;
+      line-height: 1.5;
+      text-indent: 0;
+    }
+  }
+
+  .pub__title {
+    margin: 0 0 0.3em;
+    padding: 0;
+    font-size: 1em;
+    font-weight: 600;
+    line-height: 1.4;
+
+    a {
+      color: var(--global-text-color);
+      text-decoration: none;
+
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+
+  .pub__authors strong {
+    color: var(--global-text-color);
+    font-weight: 700;
+  }
+
+  .pub__venue {
+    color: var(--global-text-color);
+  }
+
+  .pub__award {
+    display: flex;
+    align-items: center;
+    gap: 0.35em;
+    color: #d98200;
+    font-weight: 600;
+
+    img {
+      flex: 0 0 auto;
+      height: 1.3em;
+      width: auto;
+      margin: 0;
+    }
+  }
+
+  /* ----- buttons ----- */
+  .pub__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4em;
+    margin: 0.55em 0 0;
+  }
+
+  .pub__btn {
+    display: inline-block;
+    padding: 0.15em 0.7em;
+    border: 1px solid var(--global-dark-border-color);
+    border-radius: $border-radius;
+    font-size: 0.8em;
+    font-weight: 600;
+    line-height: 1.6;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: var(--global-text-color);
+    transition: $global-transition;
+
+    &:hover {
+      background: var(--global-text-color);
+      border-color: var(--global-text-color);
+      color: var(--global-bg-color);
+      text-decoration: none;
+    }
+  }
+}
+
+html[data-theme="dark"] .pubs .pub__award {
+  color: #ffb340;
+}
+
+/* ----- small screens: keep image + text side by side, smaller image ----- */
+@media (max-width: 520px) {
+  .pubs .pub {
+    gap: 0.9em;
+  }
+
+  .pubs .pub__thumb {
+    flex-basis: 96px;
+    width: 96px;
+  }
+}

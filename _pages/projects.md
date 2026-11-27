@@ -1,5 +1,6 @@
 ---
 title: "Projects"
+published: false   # hidden for now; remove this line to publish again
 permalink: /projects/
 author_profile: true
 ---

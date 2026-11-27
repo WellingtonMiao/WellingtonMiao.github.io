@@ -3,10 +3,14 @@ title: "MagBall: Magnetic Rollerball for Multi-Scale Contact Interactions on Div
 collection: publications
 category: conferences
 permalink: /publication/chi2026-submission-6th
-date: 2025-09-21
+date: 2026-04-13
+pub_year: "2026"
+# teaser: "publications/magball.png"   # thumbnail, file goes in /images/publications/
 venue: "CHI '26: ACM CHI Conference on Human Factors in Computing Systems"
 authors: "Chankyu (Charlie) Han; Yuxuan Miao; Sen Zhang; Yiyue Luo"
-paperurl: "https://chankyu-charlie.github.io/assets/pdf/MagBall_CHI26.pdf"
+doi: "10.1145/3772318.3791366"
+paperurl: "https://dl.acm.org/doi/10.1145/3772318.3791366"
+pdfurl: "https://chankyu-charlie.github.io/assets/pdf/MagBall_CHI26.pdf"
 citation: |
   **<a href="/publication/chi2026-submission-6th"
         style="text-decoration:none; color:inherit;">

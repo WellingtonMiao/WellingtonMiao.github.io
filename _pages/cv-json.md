@@ -1,6 +1,7 @@
 ---
 layout: archive
 title: "CV"
+published: false   # template CV variant (placeholder data); hidden for now
 permalink: /cv-json/
 author_profile: false
 redirect_from:

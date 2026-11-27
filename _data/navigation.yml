@@ -11,10 +11,12 @@ main:
     url: /about/
   - title: "Publications"
     url: /publications/
-  - title: "Projects"
-    url: /projects/
-  - title: "CV"
-    url: /cv/      
+  # Hidden for now (pages are also set to `published: false`). To bring them back,
+  # remove that line from _pages/projects.md / _pages/cv.md and uncomment these:
+  # - title: "Projects"
+  #   url: /projects/
+  # - title: "CV"
+  #   url: /cv/
   - title: "Fun"
     url: /fun/
 

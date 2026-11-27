@@ -1,0 +1,78 @@
+{% comment %}
+  One publication row: thumbnail on the left, details on the right.
+  Usage: {% include publication-item.html p=pub %}
+
+  Front matter fields read from each _publications/*.md entry:
+    title, authors ("A; B; C"), venue, award, teaser, paperurl,
+    pdfurl, projecturl, videourl, slidesurl, bibtexurl, doi, + page body
+  Thumbnail: set  teaser: "publications/xxx.png"  (file lives in /images/publications/).
+  With no teaser a neutral placeholder showing the venue is drawn instead.
+{% endcomment %}
+{% assign p = include.p %}
+{% assign has_detail = false %}
+{% assign body = p.content | strip %}
+{% if body.size > 0 %}{% assign has_detail = true %}{% endif %}
+
+{% if has_detail %}
+  {% assign title_url = p.url | prepend: base_path %}
+{% elsif p.paperurl %}
+  {% assign title_url = p.paperurl %}
+{% else %}
+  {% assign title_url = "" %}
+{% endif %}
+
+{% if p.teaser %}
+  {% if p.teaser contains "://" %}
+    {% assign teaser_src = p.teaser %}
+  {% else %}
+    {% assign teaser_src = p.teaser | prepend: "/images/" | prepend: base_path %}
+  {% endif %}
+{% else %}
+  {% assign teaser_src = "" %}
+{% endif %}
+
+{% assign venue_short = p.venue | split: ":" | first %}
+{% assign authors_html = p.authors | replace: "; ", ", " | replace: "Yuxuan Miao", "<strong>Yuxuan Miao</strong>" %}
+
+<article class="pub" itemscope itemtype="http://schema.org/ScholarlyArticle">
+  <div class="pub__thumb">
+    {% if teaser_src != "" %}
+      {% if title_url != "" %}<a href="{{ title_url }}" tabindex="-1" aria-hidden="true">{% endif %}
+      <img src="{{ teaser_src }}" alt="Preview image for {{ p.title | escape }}" loading="lazy">
+      {% if title_url != "" %}</a>{% endif %}
+    {% else %}
+      <div class="pub__thumb-placeholder" aria-hidden="true"><span>{{ venue_short }}</span></div>
+    {% endif %}
+  </div>
+
+  <div class="pub__body">
+    <h3 class="pub__title" itemprop="headline">
+      {% if title_url != "" %}
+        <a href="{{ title_url }}"{% unless has_detail %} target="_blank" rel="noopener"{% endunless %}>{{ p.title }}</a>
+      {% else %}
+        {{ p.title }}
+      {% endif %}
+    </h3>
+
+    {% if p.authors %}<p class="pub__authors">{{ authors_html }}</p>{% endif %}
+
+    {% if p.venue %}<p class="pub__venue"><em>{{ p.venue }}</em></p>{% endif %}
+
+    {% if p.award %}
+      <p class="pub__award">
+        <img src="{{ '/images/award-icon2.png' | prepend: base_path }}" alt="" aria-hidden="true">
+        <span>{{ p.award }}</span>
+      </p>
+    {% endif %}
+
+    <p class="pub__links">
+      {% if has_detail %}<a class="pub__btn" href="{{ p.url | prepend: base_path }}">Details</a>{% endif %}
+      {% if p.paperurl %}<a class="pub__btn" href="{{ p.paperurl }}" target="_blank" rel="noopener">Paper</a>{% endif %}
+      {% if p.pdfurl %}<a class="pub__btn" href="{{ p.pdfurl }}" target="_blank" rel="noopener">PDF</a>{% endif %}
+      {% if p.projecturl %}<a class="pub__btn" href="{{ p.projecturl }}" target="_blank" rel="noopener">Website</a>{% endif %}
+      {% if p.videourl %}<a class="pub__btn" href="{{ p.videourl }}" target="_blank" rel="noopener">Video</a>{% endif %}
+      {% if p.slidesurl %}<a class="pub__btn" href="{{ p.slidesurl }}" target="_blank" rel="noopener">Slides</a>{% endif %}
+      {% if p.bibtexurl %}<a class="pub__btn" href="{{ p.bibtexurl }}" target="_blank" rel="noopener">BibTeX</a>{% endif %}
+    </p>
+  </div>
+</article>

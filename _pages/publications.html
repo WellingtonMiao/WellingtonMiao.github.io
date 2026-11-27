@@ -7,23 +7,25 @@ author_profile: true
 
 {% include base_path %}
 
-{% assign items = site.publications | where: "category", "conferences" | sort: "date" | reverse %}
-{% if items and items.size > 0 %}
-  <h2>Conference Papers</h2>
-  <hr />
-  {% for p in items %}
-    <p>{{ p.citation | markdownify | replace: "<p>", "" | replace: "</p>", "" }}</p>
-    {% if p.paperurl %}
-      <p>
-        <a href="{{ p.paperurl }}"
-           class="btn btn--primary"
-           target="_blank"
-           rel="noopener">
-           ACM Digital Library
-        </a>
-      </p>
-    {% endif %}
-  {% endfor %}
+{% comment %}
+  Every entry in _publications/ needs a  pub_year: "2026"  field (a string).
+  Entries with  category: manuscripts  (the AcademicPages template placeholder) are hidden.
+{% endcomment %}
+{% assign visible = site.publications | where_exp: "p", "p.category != 'manuscripts'" %}
+{% assign year_groups = visible | group_by: "pub_year" | sort: "name" | reverse %}
+
+{% if year_groups.size > 0 %}
+  <div class="pubs">
+    {% for group in year_groups %}
+      <section class="pubs__year">
+        <h2 class="pubs__year-label">{{ group.name }}</h2>
+        {% assign items = group.items | sort: "date" | reverse %}
+        {% for pub in items %}
+          {% include publication-item.html p=pub %}
+        {% endfor %}
+      </section>
+    {% endfor %}
+  </div>
 {% else %}
-  <p>No conference publications yet.</p>
+  <p>No publications yet.</p>
 {% endif %}
