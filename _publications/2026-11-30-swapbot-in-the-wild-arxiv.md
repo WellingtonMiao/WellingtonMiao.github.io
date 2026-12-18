@@ -7,6 +7,7 @@ date: 2026-11-30
 pub_year: "2026"
 # teaser: "publications/swapbot.png"   # thumbnail, file goes in /images/publications/
 venue: "arXiv preprint arXiv:2612.00125"
+venue_short: "arXiv"   # text on the placeholder thumbnail
 authors: "Yunchu Zhang; Yuchen Yang; Ryan Ruihan Gao; Yuxuan Miao; Junhan Jiao; Yiyue Luo; Siddhartha Srinivasa"
 paperurl: "https://arxiv.org/abs/2612.00125"
 pdfurl: "https://arxiv.org/pdf/2612.00125"

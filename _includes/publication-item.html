@@ -8,7 +8,8 @@
     hide_details: true  -> no "Details" button and the title links to paperurl,
                            even if the entry has a page body.
   Thumbnail: set  teaser: "publications/xxx.png"  (file lives in /images/publications/).
-  With no teaser a neutral placeholder showing the venue is drawn instead.
+  With no teaser a neutral placeholder showing the venue is drawn instead
+  (the text before ":" in venue, or  venue_short: "..."  if set).
 {% endcomment %}
 {% assign p = include.p %}
 {% assign has_detail = false %}
@@ -33,7 +34,11 @@
   {% assign teaser_src = "" %}
 {% endif %}
 
-{% assign venue_short = p.venue | split: ":" | first %}
+{% if p.venue_short %}
+  {% assign venue_short = p.venue_short %}
+{% else %}
+  {% assign venue_short = p.venue | split: ":" | first %}
+{% endif %}
 {% assign authors_html = p.authors | replace: "; ", ", " | replace: "Yuxuan Miao", "<strong>Yuxuan Miao</strong>" %}
 
 <article class="pub" itemscope itemtype="http://schema.org/ScholarlyArticle">
