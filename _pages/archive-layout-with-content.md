@@ -1,4 +1,5 @@
 ---
+published: false   # template sample; kept in the repo, not built
 title: "Archive Layout with Content"
 layout: archive
 permalink: /archive-layout-with-content/

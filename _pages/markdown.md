@@ -1,4 +1,5 @@
 ---
+published: false   # template sample; kept in the repo, not built
 permalink: /markdown/
 title: "Markdown"
 author_profile: true

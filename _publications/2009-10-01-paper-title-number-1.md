@@ -1,4 +1,5 @@
 ---
+published: false   # template sample; kept in the repo, not built
 title: "Paper Title Number 1"
 collection: publications
 category: manuscripts

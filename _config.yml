@@ -197,6 +197,23 @@ exclude:
   - README
   - tmp
   - vendor
+  # template leftovers: kept in the repo, not published
+  - markdown_generator
+  - talkmap
+  - talkmap.py
+  - talkmap.ipynb
+  - talkmap_out.ipynb
+  - scripts
+  - files/paper1.pdf
+  - files/paper2.pdf
+  - files/paper3.pdf
+  - files/slides1.pdf
+  - files/slides2.pdf
+  - files/slides3.pdf
+  - files/bibtex1.bib
+  - CONTRIBUTING.md
+  - README.md
+  - docker-compose.yaml
 keep_files:
   - .git
   - .svn
@@ -230,16 +247,16 @@ kramdown:
 # -----------------------------
 collections:
   teaching:
-    output    : true
+    output    : false   # template samples; kept in the repo, not built
     permalink : /:collection/:path/
   publications:
     output    : true
     permalink : /:collection/:path/   # keep default; per-item front matter can override
   portfolio:
-    output    : true
+    output    : false   # template samples; kept in the repo, not built
     permalink : /:collection/:path/
   talks:
-    output    : true
+    output    : false   # template samples; kept in the repo, not built
     permalink : /:collection/:path/
 
 # -----------------------------
