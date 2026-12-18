@@ -166,7 +166,7 @@ strong, b { font-weight: 600; }
 .btn-ghost { background: transparent; color: var(--ink); border-color: var(--line); }
 .btn-ghost:hover { border-color: var(--ink-3); }
 
-.portrait { margin: 0; max-width: 232px; justify-self: end; width: 100%; }
+.portrait { margin: 0 clamp(0px, 4vw, 56px) 0 0; max-width: 232px; justify-self: end; width: 100%; }
 .portrait .frame { position: relative; isolation: isolate; }
 .portrait img {
   width: 100%; height: auto; aspect-ratio: 11 / 12; object-fit: cover; object-position: 50% 30%;
@@ -180,7 +180,7 @@ strong, b { font-weight: 600; }
 
 @media (max-width: 760px) {
   .hero .wrap { grid-template-columns: 1fr; }
-  .portrait { order: -1; max-width: 136px; justify-self: start; }
+  .portrait { order: -1; max-width: 136px; justify-self: start; margin-right: 0; }
   .portrait .frame::before { inset: 8px -8px -8px 8px; }
   .portrait figcaption { display: none; }
 }
