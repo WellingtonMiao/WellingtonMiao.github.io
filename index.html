@@ -1,14 +1,22 @@
+---
+# Homepage (v2). Plain HTML/CSS/JS: no theme layout, no Liquid.
+# Styles, script and images live in /assets/v2/.
+# The old AcademicPages pages (_pages/about.md, publications.html, fun.md) are kept
+# in the repo with `published: false`; their old URLs redirect here.
+layout: null
+permalink: /
+title: "Yuxuan (Wellington) Miao"
+redirect_from:
+  - /about/
+  - /about.html
+  - /publications/
+  - /fun/
+---
 <!doctype html>
-<!--
-  Redesign preview (branch: redesign-editorial). Not linked from the live site.
-  Self-contained: everything this page needs lives in /redesign/.
-  Plain HTML/CSS/JS, no build step. Jekyll copies this file as-is (no front matter).
--->
 <html lang="en" class="no-js">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex, nofollow">
   <title>Yuxuan (Wellington) Miao</title>
   <meta name="description" content="Yuxuan (Wellington) Miao, PhD student in Computer Science and Engineering at the University of Notre Dame, working on human–computer interaction, sensing and haptics.">
   <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
@@ -25,7 +33,7 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="/assets/v2/site.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -81,7 +89,7 @@
         </div>
       </div>
       <figure class="portrait reveal">
-        <div class="frame"><img src="assets/img/profile.webp" width="660" height="720" alt="Portrait of Yuxuan Miao outdoors in front of trees"></div>
+        <div class="frame"><img src="/assets/v2/img/profile.webp" width="660" height="720" alt="Portrait of Yuxuan Miao outdoors in front of trees"></div>
         <figcaption class="mono">PhD · CSE · Notre Dame</figcaption>
       </figure>
     </div>
@@ -160,7 +168,7 @@
       data-topic: textiles | fabrication | interaction | health | robotics
       data-type:  conference | journal | demo | preprint
       data-cite:  plain-text citation used by the "Copy citation" button
-    Thumbnail: replace the <div class="ph">…</div> with <img src="assets/img/xxx.webp" alt="…">
+    Thumbnail: replace the <div class="ph">…</div> with <img src="/assets/v2/img/xxx.webp" alt="…">
   -->
   <section class="block" id="publications" aria-labelledby="h-pubs">
     <div class="wrap narrow">
@@ -328,11 +336,11 @@
       <p class="fun-fact reveal">A huge roller coaster fanatic, still looking for one that can actually make him scream.</p>
       <!-- Layout: left column 2 stacked, middle 1 tall, right column 2 stacked. -->
       <div class="life-grid">
-        <figure class="reveal l1"><img src="assets/img/life-02.webp" width="1400" height="933" loading="lazy" alt="Snow-covered mountains above a turquoise glacial lake"></figure>
-        <figure class="reveal l2"><img src="assets/img/life-01.webp" width="1400" height="1050" loading="lazy" alt="Seagulls over a bay at dusk with a city skyline"></figure>
-        <figure class="reveal tall"><img src="assets/img/life-03.webp" width="913" height="1400" loading="lazy" alt="Sunlit sandstone walls of a slot canyon"></figure>
-        <figure class="reveal r1"><img src="assets/img/life-04.webp" width="1400" height="933" loading="lazy" alt="A person raking a spiral into beach sand at sunset"></figure>
-        <figure class="reveal r2"><img src="assets/img/life-06.webp" width="1400" height="933" loading="lazy" alt="Waves washing into a small cove beach"></figure>
+        <figure class="reveal l1"><img src="/assets/v2/img/life-02.webp" width="1400" height="933" loading="lazy" alt="Snow-covered mountains above a turquoise glacial lake"></figure>
+        <figure class="reveal l2"><img src="/assets/v2/img/life-01.webp" width="1400" height="1050" loading="lazy" alt="Seagulls over a bay at dusk with a city skyline"></figure>
+        <figure class="reveal tall"><img src="/assets/v2/img/life-03.webp" width="913" height="1400" loading="lazy" alt="Sunlit sandstone walls of a slot canyon"></figure>
+        <figure class="reveal r1"><img src="/assets/v2/img/life-04.webp" width="1400" height="933" loading="lazy" alt="A person raking a spiral into beach sand at sunset"></figure>
+        <figure class="reveal r2"><img src="/assets/v2/img/life-06.webp" width="1400" height="933" loading="lazy" alt="Waves washing into a small cove beach"></figure>
       </div>
     </div>
   </section>
@@ -366,6 +374,6 @@
 </footer>
 
 <div class="toast" role="status" aria-live="polite"></div>
-<script src="assets/site.js" defer></script>
+<script src="/assets/v2/site.js" defer></script>
 </body>
 </html>
