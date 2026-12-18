@@ -263,6 +263,12 @@ collections:
 # Defaults for pages & collections
 # -----------------------------
 defaults:
+  # Google Search Console verification file: serve as-is, keep out of the sitemap
+  - scope:
+      path: "google2b6579183268a8db.html"
+    values:
+      sitemap: false
+
   # _posts
   - scope:
       path: ""
