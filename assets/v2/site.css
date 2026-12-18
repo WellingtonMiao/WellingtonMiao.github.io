@@ -75,6 +75,8 @@ body {
 img { max-width: 100%; display: block; }
 a { color: inherit; text-decoration-color: color-mix(in srgb, var(--accent) 60%, transparent); text-underline-offset: 3px; text-decoration-thickness: 1px; }
 a:hover { color: var(--accent); }
+/* A link that looks exactly like the surrounding text (no underline, same colour). */
+a.plain, a.plain:hover { color: inherit; text-decoration: none; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
 ::selection { background: var(--accent-soft); }
 
