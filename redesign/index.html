@@ -130,6 +130,14 @@
           <h3>Recent</h3>
           <ol class="timeline">
             <li>
+              <span class="mono when">Dec 2026</span>
+              <span class="what">SleepVibe, sleep stage monitoring through bed-frame vibration, in <em>IMWUT</em>.</span>
+            </li>
+            <li>
+              <span class="mono when">Dec 2026</span>
+              <span class="what">AugPrint, printing foam directly onto objects, at SCF&nbsp;'26.</span>
+            </li>
+            <li>
               <span class="mono when">2026</span>
               <span class="what">Journal paper on machine-knitted magnetoactive textiles in <em>npj Flexible Electronics</em>.</span>
             </li>
@@ -164,14 +172,20 @@
         <article class="theme reveal">
           <span class="mono num">02 · Fabrication</span>
           <h3>Printed soft sensing</h3>
-          <p>Digitally fabricated soft materials: 3D-printed foams that physically augment everyday objects and add sensing to them.</p>
-          <button class="more" type="button" data-goto-topic="fabrication">See the paper (1) <span aria-hidden="true">→</span></button>
+          <p>Digitally fabricated soft materials: 3D-printed foams that physically augment everyday objects and add sensing to them, including foam printed directly onto existing objects.</p>
+          <button class="more" type="button" data-goto-topic="fabrication">See the papers (2) <span aria-hidden="true">→</span></button>
         </article>
         <article class="theme reveal">
           <span class="mono num">03 · Interaction</span>
           <h3>Contact on any surface</h3>
           <p>Input devices that work across diverse surfaces, such as a magnetic rollerball that supports contact interactions at multiple scales.</p>
           <button class="more" type="button" data-goto-topic="interaction">See the paper (1) <span aria-hidden="true">→</span></button>
+        </article>
+        <article class="theme reveal">
+          <span class="mono num">04 · Health</span>
+          <h3>Sensing for health</h3>
+          <p>Unobtrusive sensing for health and well-being, such as monitoring sleep stages through active vibration of the bed frame.</p>
+          <button class="more" type="button" data-goto-topic="health">See the paper (1) <span aria-hidden="true">→</span></button>
         </article>
       </div>
     </div>
@@ -180,7 +194,7 @@
   <!-- ============ PUBLICATIONS ============ -->
   <!--
     To add a paper: copy one <li class="pub"> block.
-      data-topic: textiles | fabrication | interaction
+      data-topic: textiles | fabrication | interaction | health
       data-type:  conference | journal | demo
       data-cite:  plain-text citation used by the "Copy citation" button
     Thumbnail: replace the <div class="ph">…</div> with <img src="assets/img/xxx.webp" alt="…">
@@ -199,6 +213,7 @@
           <button type="button" aria-pressed="false" data-value="textiles">Textiles</button>
           <button type="button" aria-pressed="false" data-value="fabrication">Fabrication</button>
           <button type="button" aria-pressed="false" data-value="interaction">Interaction</button>
+          <button type="button" aria-pressed="false" data-value="health">Health</button>
         </div>
         <div class="chips" role="group" aria-label="Type" data-filter="type">
           <span class="mono">Type</span>
@@ -208,11 +223,41 @@
           <button type="button" aria-pressed="false" data-value="demo">Demo</button>
         </div>
       </div>
-      <p class="pub-count" role="status" aria-live="polite">Showing 4 of 4</p>
+      <p class="pub-count" role="status" aria-live="polite">Showing 6 of 6</p>
 
       <div class="pub-year" data-year="2026">
         <h3>2026</h3>
         <ol class="pub-list">
+
+          <li class="pub reveal" id="pub-sleepvibe-imwut" data-topic="health" data-type="journal"
+              data-cite="Jiale Zhang, Shufeng Yin, Lingxiao Yang, Jisu Yim, Kaiyi Guo, Yuxuan Miao, Daniel Vena, Pei Zhang, Yiyue Luo, and Junyi Zhu. 2026. SleepVibe: Sleep Stage Monitoring Through Active Bed-Frame Vibration. Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. 10, 4. https://doi.org/10.1145/3857933">
+            <figure class="pub-fig"><div class="ph"><span class="mono t">Journal</span><span class="v">IMWUT</span></div></figure>
+            <div>
+              <p class="pub-meta"><span class="tag dark">Journal</span><span class="tag">2026</span></p>
+              <h4><a href="https://dl.acm.org/doi/10.1145/3857933" target="_blank" rel="noopener noreferrer">SleepVibe: Sleep Stage Monitoring Through Active Bed-Frame Vibration</a></h4>
+              <p class="pub-authors">Jiale Zhang, Shufeng Yin, Lingxiao Yang, Jisu Yim, Kaiyi Guo, <strong>Yuxuan Miao</strong>, Daniel Vena, Pei Zhang, Yiyue Luo, Junyi Zhu</p>
+              <p class="pub-venue"><em>IMWUT: Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies, Vol. 10, No. 4</em></p>
+              <div class="pub-links">
+                <a href="https://dl.acm.org/doi/10.1145/3857933" target="_blank" rel="noopener noreferrer">Paper</a>
+                <button type="button" class="copy-cite">Copy citation</button>
+              </div>
+            </div>
+          </li>
+
+          <li class="pub reveal" id="pub-augprint-scf26" data-topic="fabrication" data-type="conference"
+              data-cite="Jerry Cao, Yuecheng Peng, Hongrui Wu, Yuxuan Miao, Sanjana Satagopan, Runxin Shi, Brier Hehmeyer, Brett Emery, Jeffrey Lipton, Richard Li, Jennifer Mankoff, and Shwetak Patel. 2026. AugPrint: 3D Printing Foam Augmentations Directly Onto Objects Using Viscous Thread Printing. In Proceedings of the 11th ACM Symposium on Computational Fabrication (SCF '26). ACM. https://doi.org/10.1145/3828611.3845659">
+            <figure class="pub-fig"><div class="ph"><span class="mono t">Conference</span><span class="v">SCF '26</span></div></figure>
+            <div>
+              <p class="pub-meta"><span class="tag dark">Conference</span><span class="tag">2026</span></p>
+              <h4><a href="https://dl.acm.org/doi/10.1145/3828611.3845659" target="_blank" rel="noopener noreferrer">AugPrint: 3D Printing Foam Augmentations Directly Onto Objects Using Viscous Thread Printing</a></h4>
+              <p class="pub-authors">Jerry Cao, Yuecheng Peng, Hongrui Wu, <strong>Yuxuan Miao</strong>, Sanjana Satagopan, Runxin Shi, Brier Hehmeyer, Brett Emery, Jeffrey Lipton, Richard Li, Jennifer Mankoff, Shwetak Patel</p>
+              <p class="pub-venue"><em>SCF '26: Proceedings of the 11th ACM Symposium on Computational Fabrication</em></p>
+              <div class="pub-links">
+                <a href="https://dl.acm.org/doi/10.1145/3828611.3845659" target="_blank" rel="noopener noreferrer">Paper</a>
+                <button type="button" class="copy-cite">Copy citation</button>
+              </div>
+            </div>
+          </li>
 
           <li class="pub reveal" id="pub-magtex-npj" data-topic="textiles" data-type="journal"
               data-cite="Devin Murphy, Sen Zhang, Justin Yuhang Sun, Ghovindo Siadari, Yuxuan Miao, Weiye Xu, Jungwon Choi, and Yiyue Luo. 2026. Machine-knitted magnetoactive textiles for wireless charging, biomechanical sensing, and haptic feedback. npj Flexible Electronics. https://doi.org/10.1038/s41528-026-00663-0">
