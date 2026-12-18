@@ -104,15 +104,6 @@
     });
   });
 
-  /* research cards jump to filtered publications */
-  document.querySelectorAll('[data-goto-topic]').forEach(function (b) {
-    b.addEventListener('click', function () {
-      setFilter('type', 'all');
-      setFilter('topic', b.dataset.gotoTopic);
-      document.getElementById('publications').scrollIntoView({ behavior: 'smooth' });
-    });
-  });
-
   /* ---------- copy citation ---------- */
   var toast = document.querySelector('.toast');
   var toastTimer;
